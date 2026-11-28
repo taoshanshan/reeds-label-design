@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REED'S 姜勒比 · 正确瓶型贴合预览</title>
+<style>
+  :root{ --ink:#202a26; --sub:#78807a; --line:#ded9cf; --paper:#f7f4ee; --card:#fffdf9; --accent:#b8473c; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:0 auto;padding:46px 34px 80px}
+  .kicker{font:600 11px/1.4 Georgia,serif;letter-spacing:.28em;color:var(--sub);text-transform:uppercase}
+  h1{font:400 40px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.01em;margin:14px 0 8px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:14px;line-height:1.9;color:var(--sub);max-width:760px;margin:0 0 34px}
+  .rule{height:1px;background:var(--line);margin:0 0 34px}
+
+  .hero{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:46px;align-items:start;margin-bottom:56px}
+  .hero img{width:100%;display:block;border:1px solid var(--line);background:#fff;
+            box-shadow:0 14px 40px rgba(60,50,35,.09)}
+  .tag{display:inline-block;font:600 10px/1 Georgia,serif;letter-spacing:.2em;
+       border:1px solid var(--ink);padding:6px 10px;margin-bottom:20px}
+  h2{font:400 27px/1.35 Georgia,serif;margin:0 0 14px}
+  .desc{font-size:13.5px;line-height:2.0;color:#4b544e;margin:0 0 18px}
+  .spec{width:100%;border-collapse:collapse;font-size:12.5px;margin:22px 0 0}
+  .spec th,.spec td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  .spec th{font-weight:600;color:var(--sub);white-space:nowrap;width:132px}
+  .note{font-size:12.5px;line-height:1.95;color:var(--sub);border-left:2px solid var(--accent);
+        padding-left:14px;margin-top:24px}
+
+  .sec-title{font:400 22px/1.3 Georgia,serif;margin:0 0 6px}
+  .sec-sub{font-size:12.5px;color:var(--sub);margin:0 0 20px}
+  .compare{width:100%;border:1px solid var(--line);display:block;background:#fff;margin-bottom:52px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:52px}
+  .grid figure{margin:0;background:var(--card);border:1px solid var(--line);padding:10px}
+  .grid img{width:100%;display:block;background:#fff}
+  .grid figcaption{font-size:11.5px;color:var(--sub);padding:11px 4px 3px;line-height:1.6}
+  .grid b{display:block;font:600 13px/1.5 Georgia,serif;color:var(--ink);letter-spacing:.03em}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .cols h3{font:400 18px/1.4 Georgia,serif;margin:0 0 12px}
+  ul{font-size:12.5px;line-height:2.05;color:#4b544e;padding-left:18px;margin:0}
+  li{margin-bottom:4px}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+         font-size:11px;letter-spacing:.06em;color:var(--sub)}
+  @media(max-width:900px){.hero,.cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">REED'S · Package Design · 2026 · Bottle Mockup</div>
+  <h1>正确瓶型 <em>·</em> 标签贴合</h1>
+  <p class="lede">以用户确认的瓶身照片为底图（绿色瓶盖 / 透明肩部 / 腰部标签 / 下部斜向防滑凹槽 / 橙色液体），
+  将 103 mm 环形标签按圆柱投影贴合。四个方向使用同一瓶型、同一光照与同一贴合区间，便于横向比较。</p>
+  <div class="rule"></div>
+
+  <div class="hero">
+    <img src="D_果汁晕染_JUICE_WASH_正确瓶身.png" alt="主推方案 D 果汁晕染 瓶身效果图">
+    <div>
+      <span class="tag">MAIN RECOMMENDATION · 主推</span>
+      <h2>D　果汁晕染 JUICE WASH</h2>
+      <p class="desc">暖白纸感底上，柔焦果汁晕染收在下半部，四果以带瓣膜与果肉颗粒的鲜切形态横向排布；
+      超大衬线 REED'S 居中，中文「姜勒比」用宋体，上半部大面积留白。
+      贴到实瓶后品牌在货架正面完整可见，整体清爽、有艺术感，且与橙色液体同色系而不抢戏。</p>
+      <table class="spec">
+        <tr><th>瓶型 / 容量</th><td>BH26102-500ML-B · 500 mL · Ø65 mm</td></tr>
+        <tr><th>标签展开尺寸</th><td>204.2 × 103 mm（65 × π ≈ 204.2，建议四边 +3 mm 出血）</td></tr>
+        <tr><th>参考图贴合区</th><td>x 486–885 / y 615–1065 px（399 × 450 px，比例 0.887）</td></tr>
+        <tr><th>投影方式</th><td>纵向线性等比；横向取正面可见弧段 ≈ 91.3 mm，线性 + arcsin 混合模拟圆柱边缘压缩</td></tr>
+        <tr><th>光照处理</th><td>左亮右暗 + 左侧高光条、上下边缘弧度、接缝阴影、四周羽化</td></tr>
+        <tr><th>底图</th><td>瓶身底图_正确瓶型.png（用户提供的正确瓶型，未改动瓶身轮廓与液体）</td></tr>
+      </table>
+      <p class="note"><b>正面视图说明：</b>0 糖 0 脂 徽章、配料表、营养成分表与条码位于展开稿右翼，
+      绕瓶后落在<b>背面</b>，因此正面照片看不到 —— 这是环形标签的正常表现，不是漏印。
+      若希望正面直接看到「0 糖 0 脂」，需要把卖点移到展开稿中部并同步更新印刷稿，我可以按这个改。</p>
+    </div>
+  </div>
+
+  <h3 class="sec-title">四方向同瓶型对比</h3>
+  <p class="sec-sub">同一底图、同一贴合参数。D 为最新重做方向，A / B / C 为上一轮保留的历史方案。</p>
+  <img class="compare" src="四方向_正确瓶身对比.png" alt="四方向正确瓶身对比">
+
+  <div class="grid">
+    <figure><img src="D_果汁晕染_JUICE_WASH_正确瓶身.png" alt="D"><figcaption><b>D 果汁晕染 JUICE WASH</b>主推 · 柔焦水彩鲜切果片</figcaption></figure>
+    <figure><img src="A_果光叠印_HALO_正确瓶身.png" alt="A"><figcaption><b>A 果光叠印 HALO</b>四枚半透明果片叠印成色谱</figcaption></figure>
+    <figure><img src="B_色带分序_SPECTRUM_正确瓶身.png" alt="B"><figcaption><b>B 色带分序 SPECTRUM</b>硬边果色带 · 瑞士极简</figcaption></figure>
+    <figure><img src="C_单果切片_SLICE_正确瓶身.png" alt="C"><figcaption><b>C 单果切片 SLICE</b>巨大抽象柑橘切片 · 品牌压圆心</figcaption></figure>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h3>本次新增文件</h3>
+      <ul>
+        <li>D / A / B / C 四张 <code>_正确瓶身.png</code>（1373 × 1717，与原图同尺寸）</li>
+        <li><code>四方向_正确瓶身对比.png</code> 横向对比长图</li>
+        <li><code>瓶身底图_正确瓶型.png</code> 参考底图副本</li>
+        <li><code>_src/_bottle_fit.py</code> 参数化圆柱投影合成脚本，可换标签 / 调贴合区间重跑</li>
+      </ul>
+    </div>
+    <div>
+      <h3>印刷前仍需厂方复核</h3>
+      <ul>
+        <li>工程图标准贴标腰线仅 40 mm，103 mm 标签会覆盖下部斜向防滑凹槽区，且瓶径由 Ø65 渐变至 Ø66.5 —— 建议 PET 收缩膜标或按瓶模出锥形刀模。</li>
+        <li>配料、营养成分、条码数字、果汁含量为排版示意，须替换为实测配方与法规文本；「0 糖 0 脂」宣称需符合 GB 28050。</li>
+        <li>印前文字转曲，建议四色印刷 + 局部哑油，保留大面积留白。</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>REED'S 姜勒比 · 103 mm 瓶身标签 · 正确瓶型贴合 · 生成脚本可复现</footer>
+</div>
+</body>
+</html>
